@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot 🤖</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 AI Chatbot</h1>
+            <p>Local LLM powered by Ollama</p>
+            <div class="model-selector">
+                <label for="model">Model:</label>
+                <select id="model">
+                    <option value="llama3.2">llama3.2</option>
+                </select>
+                <button id="refresh-models" title="Refresh models">🔄</button>
+            </div>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-messages">
+                <div class="message bot">
+                    <div class="avatar">🤖</div>
+                    <div class="content">
+                        <p>Hello! I'm your local AI assistant. I run entirely on your machine using Ollama. How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <textarea id="user-input" placeholder="Type your message..." rows="1"></textarea>
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>All conversations stay local 🔒</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
